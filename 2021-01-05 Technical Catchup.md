@@ -17,11 +17,11 @@ Assumption: making a form builder could save time
 
  ### Questions
  - [ ] are we building SOMETHING?
- - [ ] Could we make MOJ forms as a service
+ - [ ] Could we make [[MOJ forms]] as a service
  - [ ] tech choices
 
 ### notes
- - gforms at hmrc
+ - [[hmrc gform]]
  - https://gds.blog.gov.uk/2021/07/06/making-all-forms-on-gov-uk-accessible-easy-to-use-and-quick-to-process/#what-has-been-done-before%23
  - md and gh-pages
  - agile is for software
