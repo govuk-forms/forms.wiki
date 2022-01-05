@@ -1,4 +1,3 @@
-## Where are we?
 - quickly and cheaply test how we can best affect this problem
 
 Problems:
@@ -26,10 +25,19 @@ Assumption: making a form builder could save time
  - md and gh-pages
  - [[Xgov Form Builder]]
 
-## Tech choices backend
-- go, ruby
-- node, python
-- Java
+## Tech choices  for backend
+The feeling in the team is this is the priority:
+
+1. nodejs, ruby
+2. go, python
+3. Java
+
+### Rationale
+
+Go is deprioritised because in the GSD Way:
+
+> Go is an appropriate language for systems programming, like proxying, routing, and transforming HTTP requests. However you should only write these sorts of components if there is no alternative maintained open source tool available.
+
 
 ### Tech choices frontend
 - sass
