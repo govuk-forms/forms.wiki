@@ -1,1 +1,1 @@
-Welcome to the CIFU wiki!
+Welcome to the CIFU wiki
