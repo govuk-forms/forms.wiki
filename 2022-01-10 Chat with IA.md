@@ -31,6 +31,8 @@ PE:
 - end up with a risk assessment, and a form saying "risk" tolerable to the risk owner
 	- Was Fiona, will be someone new
 - [[Verify Hub]] is similar, so is Signin
+
+JL:
 - [[Google Forms]], as an example for instance, may have quirks builtin - we ask why, what does it benefit us - justify it.
 - Justify your tools to data subjects - other departments.
 - Segmentation the retention - orgs must be able to configure their retention - customer configured. Org per org.
