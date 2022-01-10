@@ -1,1 +1,1 @@
-[[2022-01-05-Technical-Catchup]]
+[[2022-01-05 Technical Catchup]]
