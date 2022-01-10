@@ -26,7 +26,7 @@ JS:
 
 PE:
 - DPIA look at what the data is, who the parties are, from [[IA]] we run some threat modelling.
-	- Google forms has security controls out of the box, for instance
+	- [[Google forms]] has security controls out of the box, for instance
 - We put together a scope, pentest etc
 - end up with a risk assessment, and a form saying "risk" tolerable to the risk owner
 	- Was Fiona, will be someone new
