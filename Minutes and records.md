@@ -1,1 +1,3 @@
-[[2022-01-05 Technical Catchup]]
+- [[2022-01-05 Technical Catchup]]
+- [[2022-01-10 Technical Catchup]]
+- [[2022-01-10 Chat with IA]]
