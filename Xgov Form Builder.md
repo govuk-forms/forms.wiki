@@ -11,3 +11,5 @@ Dan's looked at it with a view to adding accounts/auth.
 - Could we change it? Maybe starting from scratch is better
 - Maybe we could plug in this as the forms designer for Alpha, rewrite it in the future
 - Publishing and preview could be done outside, as an api, keep it out of this builder
+
+When you open a form in the form builder, it COPIES it?!
