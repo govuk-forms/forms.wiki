@@ -1,6 +1,6 @@
 hhttps://github.com/XGovFormBuilder/digital-form-builder
 
-# [Draft] User based forms spike update
+# User based forms spike update
 
 Spike wrapped up on 27/01/2022
 
