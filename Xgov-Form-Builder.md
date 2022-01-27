@@ -1,8 +1,12 @@
-https://github.com/XGovFormBuilder/digital-form-builder
+hhttps://github.com/XGovFormBuilder/digital-form-builder
 
 # [Draft] User based forms spike update
 
-PR based on this spike can be found [here](https://github.com/alphagov/digital-form-builder/pull/3)
+Spike wrapped up on 27/01/2022
+
+PRs based on this spike: 
+- [Digital form builder](https://github.com/alphagov/digital-form-builder/pull/3)
+- [Forms API](https://github.com/alphagov/forms-api-prototype/pull/1)
 
 ## Changes required
 
@@ -31,14 +35,31 @@ The PR goes into more detail, in short:
 
 The XGov designer/runner are probably a fine base to get things in place during private beta - although (as things move forward) we're likely to replace at least one of them with our own from scratch as the users of our service differ, it can get us in good stead for private beta where we can support our users more if required. 
 
-The main outstanding question would be the one of 
+The main outstanding question would be how to handle the authentication when we're connected with another service, until we have an authentication service to test this out we will need to wait to answer this. 
 
-The initial steps I would take:
-- Add an API persistence option to the designer
-  - NB: We can contribute this back upstream
-- Add an API storage option for the Runner
-  - NB: We can contribute this back upstream
-- 
+At the moment I'd recommend that we consider the following approach:
+- Reuse the XGov Designer in the beginning of private beta
+  - We could disable functionality we don't want in our version by just removing code (e.g. Integration with govuk pay)
+- Reuse the XGov Runner in the beginning of private beta
+- Adapt the two to use our newly created forms API (which can handle the publishing)
+  - This could (and should where it makes sense to) involve committing some of our changes back upstream
+    - API Persistence layer
+    - API Connection for forms in the runner
+    - (?) Proposing a solution for authentication, though our approach may wildly differ to what would be ideal from the XGov community
+- Build up the supporting apps separately using our chosen tech stack, E.g.
+  - Form management frontend using Rails for the form/organisation management interface
+  - Submitter API build using <API tech stack>
+- Assess the urgency of replacing the designer, and begin to work towards it when it makes sense to
+
+Trade offs to be aware of and considerate of reusing these (based on my experience changing things):
+
+- The format the forms are stored in will have to be using the existing XGov form model to begin with, and any iterations in the future may become complex as they're large JSON documents which makes them harder to change
+- The XGov Designer is designed for more DDaT specialists than our service is aimed at, we may need to give more support to the users 
+  in private beta
+- We did not build the XGov Form Builder, therefore working with it will require some level of onboarding/figuring things out if we do ever encounter any bugs with it that need fixing
+- The XGov Form Builder has not been accessibility tested (?), which means we need to be aware of the impact that may have on people with accessibility needs in the short term
+(- Other points can be listed here in the future if we think of any)
+
 
 ----
 
