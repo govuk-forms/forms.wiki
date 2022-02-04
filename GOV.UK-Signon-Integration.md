@@ -5,7 +5,7 @@ The [GOV.UK Signon application](https://docs.publishing.service.gov.uk/repos/sig
 ## [Draft] Context
 
 - We would like to avoid creating our own authentication system if possible
-- GOV.UK Sign-on is likely used by our target users already (e.g. people who publish content on GOV.UK)
+- GOV.UK Signon is likely used by our target users already (e.g. people who publish content on GOV.UK)
 - etc
 
 
