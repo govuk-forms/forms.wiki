@@ -12,7 +12,7 @@ The [GOV.UK Sign-on application](https://docs.publishing.service.gov.uk/repos/si
 ***
 
 # 
-## [Date] Spike - Integration with Rails/XGov designer
+## 04/02/2022 Spike - Integration with Rails/XGov designer
 
 ### Questions to answer
 
