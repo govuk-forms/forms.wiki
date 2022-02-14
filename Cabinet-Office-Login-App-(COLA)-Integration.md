@@ -34,3 +34,8 @@ Once we had logged in, we could see that a cookie was set which contained a JWT 
   - Temp
 - **How can we interact with our Forms API using the authenticated user**
   - Once we have integrated, the users email is stored in the JWT token we obtain from COLA, we just need the key it was signed with to verify it. In theory, we could just pass this same token onto our API and use COLA as the authentication for both, or use the COLA token as the basis for generating our own JWT to interact with the API.
+
+### Summary of findings
+
+- Once integrated, COLA works pretty seamlessly for the user when logged in. However the process to login is a little cumbersome using at least an email magic link (+ text in some cases) rather than a password. 
+- The cookie JWT that is provided by COLA is robust enough for what we'd want to do, though permission management would need to be handled by our own service
