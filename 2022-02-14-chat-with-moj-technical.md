@@ -11,7 +11,7 @@
 
 CB: Branching forms really opens it up to most forms - many forms NEED branching
 
-- [ ] what diagram software is this? - whimsical
+- [x] what diagram software is this? - whimsical
 
 BB: Demoed architecture diagrams
 
