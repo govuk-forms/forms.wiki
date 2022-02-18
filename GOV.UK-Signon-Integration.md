@@ -42,10 +42,10 @@ This token can also be passed to the XGov Designer following some updates, meani
   - Once the application is created, we can get the OAuth ClientID/Secret from the publishing team and use that for the OAuth flow
     - With `gds-sso` this is done by setting environment variables
 - **How easy is it to onboard new users to GOV.UK Signon**
-  - New users require a GOV.UK Signon account to be created, this can only be done by <??>. After which they receive an invite to the
-    publishing platform to create an account, and can then be added by admins to the application
+  - New users require a GOV.UK Signon user to be created, this can only be done by a GOV.UK Signon admin, who also sets the GOV.UK Forms application permission. The user will receive an invite from the
+    GOV.UK Publishing Platform to set their GOV.UK Signon password
 - **How easy is it to onboard _existing_ users to our service on GOV.UK Signon**
-  - A GOV.UK Signon admin must add the user to the application
+  - A GOV.UK Signon admin must give the user the GOV.UK Forms application permission
 - **How can we interact with our Forms API using the authenticated user**
   - The `gds-sso` gem creates `User` accounts for us automatically, extracting the fields that are returned and storing them in the 
     database for each new user. 
