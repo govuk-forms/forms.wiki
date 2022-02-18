@@ -6,7 +6,7 @@ The Cabinet Office Login App is an authentication service for use with services 
 
 - We require a login for GOV.UK Forms
 - Don't want to create a new login
-- COLA is used for certain cabinet office applications 
+- COLA is used to control access to some cabinet office applications 
 
 ## February 2022 - Spike integration
 
@@ -29,9 +29,12 @@ Once we had logged in, we could see that a cookie was set which contained a JWT 
 ### Answers
 
 - **How do we onboard a new service with COLA?**
-  - Temp
+  - AWS CloudFront public and origin URLs configured in front of service
+  - Lambda@Edge JWT checker deployed
+  - Amazon Cognito user pool created for the service
+  - Service admins identified and added to user pool
 - **How easy is it to onboard new users to COLA**
-  - Temp
+  - Service admins can create new users in the user pool
 - **How can we interact with our Forms API using the authenticated user**
   - Once we have integrated, the users email is stored in the JWT token we obtain from COLA, we just need the key it was signed with to verify it. In theory, we could just pass this same token onto our API and use COLA as the authentication for both, or use the COLA token as the basis for generating our own JWT to interact with the API.
 
@@ -39,3 +42,4 @@ Once we had logged in, we could see that a cookie was set which contained a JWT 
 
 - Once integrated, COLA works pretty seamlessly for the user when logged in. However the process to login is a little cumbersome using at least an email magic link (+ text in some cases) rather than a password. 
 - The cookie JWT that is provided by COLA is robust enough for what we'd want to do, though permission management would need to be handled by our own service
+- It's possible that we'd have to set up and manage our own instance of COLA rather than use the existing one
