@@ -1,4 +1,6 @@
-# Versioning mini-spike for private beta
+This is our current thinking on how we might handle versions in the GOV.UK Forms product. This originated as a spike in February 2022, but we intend to iterate it as we learn more.
+
+We are fairly sure we will need a way to handle versions at some point but exactly what form this takes, and when we implement it, is a question we think is best answered during private beta. 
 
 ## No versioning
 
@@ -40,6 +42,7 @@ Here we’ve added the concept of ‘versions’ within the platform. These are 
 ### Possible UI
 A simple interface for managing versions might look something like this:
 ![](https://lh3.googleusercontent.com/EeJj5C7Y9J_Nnu-5XqiMe25rgSTy6MJ8iQfObgpllCtzFJPieRQVwabcTXeouOgRFdcwI-UcYOtgHAIYm_Mwi62glrk-epSgxD6fZaIYBaaCVIo5nCjRdx7lOiM3eAhj_iNv8J6D)
+[Implemented in our publishing prototype](https://forms-prototypes.london.cloudapps.digital/publisher/versions)
 
 Editing one of the older versions would create a new draft version, and make it the current item:  
 ![](https://lh4.googleusercontent.com/L2NkZO1lRYlgaT6lP4xu_AZwAcZ-o_nva1n4z73vt9fWrYa1bEzyUji-zJBDx4MJg7-TtMpSHEMR1u1j0SDYGqoEVuMX11z1E_uR9os5n4eK0-woAW6HL_JZBDTQMst44npXxLlT)
@@ -66,4 +69,5 @@ This document provides a broad overview of our possible approach to versions, bu
 - Where is the right point in the form lifecycle to save a version? In the 'Simpleish' proposal we're assuming that it's when a document gets published, which feels like a reasonable starting point, but users may want it to happen at other times.
 - Do we preserve the comments on older versions, or should these be considered temporary?
 - How transparent should the versioning process be? Is it something users will want to be aware of when they're working on (as it is on Whitehall), or should it be something that happens in the background?
-- There will be lots of interaction and content design concerns not thought of here
+
+There will be lots of interaction and content design concerns not thought of here.
