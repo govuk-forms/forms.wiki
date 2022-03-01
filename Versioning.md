@@ -69,5 +69,6 @@ This document provides a broad overview of our possible approach to versions, bu
 - Where is the right point in the form lifecycle to save a version? In the 'Simpleish' proposal we're assuming that it's when a document gets published, which feels like a reasonable starting point, but users may want it to happen at other times.
 - Do we preserve the comments on older versions, or should these be considered temporary?
 - How transparent should the versioning process be? Is it something users will want to be aware of when they're working on (as it is on Whitehall), or should it be something that happens in the background?
+- What happens for an end user when a new version is published? Do they continue filling out the old version? Are they redirected to the beginning of the new form? Would we want to vary this depending on whether the change is minor?
 
 There will be lots of interaction and content design concerns not thought of here.
