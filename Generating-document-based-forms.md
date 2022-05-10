@@ -1,5 +1,3 @@
-# Generating document-based forms
-
 At some point we may want to look at generating document based forms (also called 'offline forms') automatically. This would reduce the need for form creators to maintain two copies of the same form, and save them time. 
 
 ## Advice on creating forms in Word from [Caroline Jarrett](https://twitter.com/cjforms)
