@@ -4,14 +4,15 @@ We are fairly sure we will need a way to handle versions at some point but exact
 
 ## No versioning
 
-![The diagram starts at Draft.
-Draft moves to Review via Submit for review
-Review moves to Draft via Edit after review
-Review moves to Live via Publish reviewed form
-Live  moves to Unpublished via Manually unpublish
-Unpublished moves to Draft via Edit form](https://lh3.googleusercontent.com/ma58Zz0PGUYlvK-h8YCl5B4Lxc0PgHwQQLdcHHeED7UN98gsjmjRCjtMg9DCIVSHibvQXKAAZHWjh1W2M1XM6Q8zTHCCVSfN3_EAZtxr6QGkRj9dOsdSXlMk7Rb2TdmvyUflBZNd "Flow diagram showing form states")
-
-[View diagram - Mermaid Live Editor](https://mermaid.live/edit/#pako:eNpV0MuuwiAQBuBXmcyqJvoCXbiodKeJ8bJjM8rUkgBtEDTG-u5Si_EcVjPhm38CTzx3irHEi6e-hYOQDtKpCuGpCbPcwWKxhGEfT1YHaDoPnm-a7wOsit2nynA1wVollsb5B6t_YBtPRl_bfMtqzLQDiGKtb5yzxEQ35CIZ84Do-mlqgLo4fhtWmdd_Vk9pFc7RsrekVXrfc2QSQ8uWJZapVNxQNEGidK9EY68o8DjfeSwbMleeI8XQ7R_ujGXwkb9IaErfZbN6vQGP_WkM) 
+```mermaid
+graph TD
+    B(Draft)
+    B --> |Submit for review| C(Review)
+    C --> |Edit after review| B
+    C --> |Publish reviewed form| D(Live)
+    D --> |Manually unpublish| E(Unpublished)
+    E --> |Edit form| B
+```
 
 This flow has no native way to update a form without unpublishing it. This would mean that updating a form would be tricky - have to make a new form, get the link on GOV.UK changed, then unpublish the old form. Clunky, but guarantees that the change goes through the GOV.UK publisher, so it introduces a degree of quality control. This implementation would make it easy to handle users who are filling out a form when the form changes (they’ll stay on the old form by default), but creates a few issues:
 
@@ -25,17 +26,17 @@ This is unlikely to be a long-term solution, but maybe this is enough for the in
 
 ## Simpleish versioning
 
-![The diagram starts at New Version.
-New version moves to Draft
-Draft moves to Review via 'Submit for review'
-Review moves back to Draft via 'Edit after review'
-Review moves to Live via 'Publish reviewed form'
-Live moves to Unpublished via 'Manually unpublish'
-Live moves to Unpublished via 'Publish another version'
-Live moves back to New version via 'Edit form'
-Unpublished moves back to New version via 'Edit form'](https://lh3.googleusercontent.com/EgpV2_QD78DuU4wUrTB6TUFZNDbiDH6mOKYWUKPmdsK5W5C6tAxWnhfiQB6YmkLz8QKgyTt4uS6WQVIUV3n5PIsQByk8jM2yesVcbSF2ixHpo9U66biR0wdJiUlZf6MUce6Qwokt)
-
-[View diagram - Mermaid Live Editor](https://mermaid.live/edit#pako:eNplkU1ugzAQha8ymhWVkguwqBQCuzaqmmRVupjEQ7GEbWRsoijk7jUYVKF6NZ73vTf-eeDVCMYUfyy1NZzyUkNYu68D36Bn20mjv2G7fYUsyS1V7iUC2dQbjv6ipIPKWLDcS74NsE8-p2oG9xEsRMCCnf_AbAV8-Esju3pWWYyZaoA8eZM9z1l5RN9Je2qaO3jdRtcARXJeNizW-JJM2rg6zJ9vFTwrbDphHLqLQvFfwA0qtoqkCE_2GLESQ6jiEtNQCq7IN67EUj8D6ltBjke_sZhW1HS8QfLOHO_6iqmznhcolxR-QM3U8xceV4MW) 
+```mermaid
+graph TD
+    A[New version] --> B(Draft)
+    B --> |Submit for review| C(Review)
+    C --> |Edit after review| B
+    C --> |Publish reviewed form| D(Live)
+    D --> |Manually unpublish| E(Unpublished)
+    D --> |Publish another version| E
+    D --> |Edit form| A
+    E --> |Edit form| A
+```
 
 Here we’ve added the concept of ‘versions’ within the platform. These are created when someone tries to edit a Live or Unpublished form. This would make it easier to roll back to previous versions of the form, or to abandon an unwanted draft. In this model we don’t bother creating versions when a draft or review form is edited, in order to reduce the number of simultaneous versions of the same form - we assume that a version is only worth taking a snapshot of when it goes live.  This model could work well with the comment-based reviewing in the publishing prototype - if we attach the comments at version level then we can avoid the situation where long-lived forms have years worth of comments, and make it easier to see what changes the comments apply to.
 
