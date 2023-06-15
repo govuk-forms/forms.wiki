@@ -13,5 +13,7 @@ You can view our product page, and sign up for updates about our progress, at [f
 
 Come chat to us, we're #govuk-forms on UK Government Digital slack.
 
+Information about contacting the team in other ways is on [our support page](https://www.forms.service.gov.uk/support/).
+
 ### Pronunciation
 When you say it out loud, say "gov dot yew kay forms".
