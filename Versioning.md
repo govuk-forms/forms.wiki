@@ -66,14 +66,14 @@ Whitehall has a diff tool for comparing versions:
 ![](https://lh3.googleusercontent.com/QBBXQuaZW90vryQ8DjKvbZzmCjxBtYznmk45ylVVovCmA0eyFbQzTw_nXX1TncYOv3GJpN59HmIpip_Z3oUArz266r4_bc3ao2bVlq2MuH8S2ykpKQtBp15GV_9SMgUQM2o6mfaN)  
 
 ## Versioning (as of January 2024)
-This is roughly how versioning is presented to users in the platform:
+We ended up implementing an even simpler form of versioning, without the review steps or the ability for users to manually un-live a form. This is roughly how versioning is presented to users in the platform:
 
 ```mermaid
 graph TD
     A[New form] --> B(Draft)
     D[New version] --> B(Draft)
     B --> |Make your form live| C(Live)
-    C --> |Make unlive with rake task| B
+    C --> |Make the form unlive with rake task| B
     C --> |Create a draft to edit form| D
 ```
 
