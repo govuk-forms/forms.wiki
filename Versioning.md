@@ -65,6 +65,18 @@ Comments (‘remarks’ in Whitehall) are attached at version level:
 Whitehall has a diff tool for comparing versions:
 ![](https://lh3.googleusercontent.com/QBBXQuaZW90vryQ8DjKvbZzmCjxBtYznmk45ylVVovCmA0eyFbQzTw_nXX1TncYOv3GJpN59HmIpip_Z3oUArz266r4_bc3ao2bVlq2MuH8S2ykpKQtBp15GV_9SMgUQM2o6mfaN)  
 
+## Versioning (as of January 2024)
+This is roughly how versioning is presented to users in the platform:
+
+```mermaid
+graph TD
+    A[New form] --> B(Draft)
+    D[New version] --> B(Draft)
+    B --> |Make your form live| C(Live)
+    C --> |Make unlive with rake task| B
+    C --> |Create a draft to edit form| D
+```
+
 ## Things to try in Private Beta and beyond
 This document provides a broad overview of our possible approach to versions, but we intend to iron out the details in Private Beta with real users. Things we're interested in experimenting with include:
 - Where is the right point in the form lifecycle to save a version? In the 'Simpleish' proposal we're assuming that it's when a document gets published, which feels like a reasonable starting point, but users may want it to happen at other times.
