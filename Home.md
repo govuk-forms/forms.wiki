@@ -4,7 +4,6 @@
 
 Our core applications are:
 - [forms-admin](https://github.com/alphagov/forms-admin)
-- [forms-api](https://github.com/alphagov/forms-api)
 - [forms-runner](https://github.com/alphagov/forms-runner)
 - [forms-product-page](https://github.com/alphagov/forms-product-page)
 
