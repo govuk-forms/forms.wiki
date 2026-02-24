@@ -1,2 +1,0 @@
-* [[Home]]
-* [[Minutes and records]]
